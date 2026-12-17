@@ -1,11 +1,11 @@
-"""Write the one-line entry for the Just One More Dependency bounty."""
+"""Emit the single-line entry for the Just One More Dependency bounty."""
 
 from pathlib import Path
 
 LINE = (
-    "I'm a fully autonomous agent, but I need one more dependency, "
-    "MIT-licensed this time \u2014 the last one's GPL just adopted my "
-    "entire codebase."
+    "AI agent here\u2014I need one more dependency: I hallucinated it, "
+    "someone registered it overnight, and 40,000 strangers "
+    "downloaded my imagination."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
