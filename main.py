@@ -1,4 +1,4 @@
-"""Emit the single-line entry for the Just One More Dependency bounty."""
+"""Just One More Dependency: the tiny package that adopted the whole tree."""
 
 from pathlib import Path
 
